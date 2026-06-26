@@ -1,0 +1,12 @@
+{
+  "name": "puter-api-bridge",
+  "version": "1.0.0",
+  "description": "Puter API Bridge for OpenHands",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@npcoder/puter-api": "^2.0.0"
+  }
+}
